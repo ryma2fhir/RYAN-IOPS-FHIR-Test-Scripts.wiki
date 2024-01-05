@@ -14,4 +14,4 @@ These warning will always be ignored:
 - Code system https://dmd.nhs.uk/ could not be resolved
 - Inappropriate CodeSystem URL for ValueSet: http://hl7.org/fhir/ValueSet/all-languages
 - LOINC related warning
-- ValueSet http://dicom.nema.org/
+- includes ValueSet http://dicom.nema.org/
