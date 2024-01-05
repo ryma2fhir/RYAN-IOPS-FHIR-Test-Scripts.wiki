@@ -30,7 +30,7 @@ These are all installed on ubuntu-latest, more info on this runner, and the soft
 
 ## Workflow Steps
 
-**Check out IOPS-Validation **  
+**Check out IOPS-Validation**  
 Checks out this repo as `validation`. See [checkout](https://github.com/actions/checkout) for more details.
 
 **Check out validation-service-fhir-r4**  
