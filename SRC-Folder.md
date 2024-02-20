@@ -1,11 +1,5 @@
-This file is used by both:
-- validate.test.ts
-- validator.test.ts
+#Overview
 
-It contains the following functions:
-
-### raiseWarning
-Allows warnings to be raised or ignored. Return true for raising, false for ignoring. All warnings SHALL have a comment detailing why they have been included. Any issues with the HAPI server SHALL also have a issue raised within [HAPI-FHIR Github](https://github.com/hapifhir/hapi-fhir/issues).
-
-### raiseError
-Allows errors to be raised or ignored. Return true for raising, false for ignoring. All warnings SHALL have a comment detailing why they have been included. Any issues with the HAPI server SHALL also have a issue raised within [HAPI-FHIR Github](https://github.com/hapifhir/hapi-fhir/issues).
+- **common.ts**: This script is used by both the validate.ts and validator.ts, and performs tasks such as downloading FHIR packages, converting xml to json, testing files, and setting up the github summary. 
+- **validate.ts**: This script validates the FHIR resources within a repository, including all assets and examples
+- **validator.ts**:  This script validates the validator. It is used to ensure any updates to the test-script repo and validation-service repo are working as intended before pushing to the main branch.
